@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EVS IT Issue Analyzer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>EVS IT Issue Analyzer</h1>
+        <p>Upload a screenshot and add a comment to help the AI explain what is happening and classify the issue.</p>
+      </header>
+
+      <section class="panel">
+        <label for="screenshotInput">Screenshot</label>
+        <input id="screenshotInput" type="file" accept="image/*" />
+        <img id="preview" alt="Screenshot preview" hidden />
+      </section>
+
+      <section class="panel">
+        <label for="commentInput">Issue comment</label>
+        <textarea id="commentInput" rows="5" placeholder="Example: The monitor is black, and the user reports a blank screen after startup."></textarea>
+      </section>
+
+      <button id="analyzeButton" type="button">Analyze issue</button>
+
+      <section class="result panel" id="resultSection" hidden>
+        <h2>Analysis</h2>
+        <p><strong>Category:</strong> <span id="issueCategory">-</span></p>
+        <p><strong>Description:</strong> <span id="issueDescription">-</span></p>
+      </section>
+    </main>
+
+    <script src="issueAnalyzer.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
