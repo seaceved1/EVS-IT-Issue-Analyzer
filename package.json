@@ -1,0 +1,9 @@
+{
+  "name": "evs-it-issue-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze a screenshot and IT comment to classify an issue category.",
+  "main": "issueAnalyzer.js",
+  "scripts": {
+    "test": "node --test"
+  }
+}
